@@ -1,0 +1,21 @@
+# Core
+Django==5.0.4
+djangorestframework==3.15.1
+djangorestframework-simplejwt==5.3.1
+
+# Database
+psycopg2-binary==2.9.9
+
+# Cache (optional — can use LocMemCache locally without Redis)
+django-redis==5.4.0
+redis==5.0.4
+
+# Utilities
+django-cors-headers==4.3.1
+django-filter==24.2
+python-decouple==3.8
+Pillow==10.3.0
+
+# Dev / Testing
+coverage==7.5.0
+factory-boy==3.3.0
